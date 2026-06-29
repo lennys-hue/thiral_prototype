@@ -1,0 +1,5 @@
+thiral-next/node_modules/
+thiral-next/.next/
+thiral-next/*.tsbuildinfo
+thiral-next/.env*.local
+.DS_Store

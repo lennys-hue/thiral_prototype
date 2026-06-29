@@ -2,7 +2,7 @@ import { finalCta, CONFIGURATOR_URL } from "@/content/landing-copy";
 
 export default function FinalCta() {
   return (
-    <section className="finalcta">
+    <section className="finalcta" id="contact">
       <div className="wrap">
         <h2 className="display reveal">{finalCta.title}</h2>
         <div

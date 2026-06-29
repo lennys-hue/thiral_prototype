@@ -8,6 +8,7 @@ import Pillars from "@/components/Pillars";
 import Series from "@/components/Series";
 import PersonaSelector from "@/components/PersonaSelector";
 import Teasers from "@/components/Teasers";
+import Faq from "@/components/Faq";
 import Newsletter from "@/components/Newsletter";
 import FinalCta from "@/components/FinalCta";
 import Footer from "@/components/Footer";
@@ -39,6 +40,7 @@ export default function Home() {
         </div>
 
         <Teasers />
+        <Faq />
         <Newsletter />
         <FinalCta />
       </main>
