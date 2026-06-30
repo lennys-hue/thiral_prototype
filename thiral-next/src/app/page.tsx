@@ -13,12 +13,14 @@ import Newsletter from "@/components/Newsletter";
 import FinalCta from "@/components/FinalCta";
 import Footer from "@/components/Footer";
 import MobileCta from "@/components/MobileCta";
+import CursorGlow from "@/components/CursorGlow";
 
 export default function Home() {
   return (
     <>
       <ScrollProgress />
       <RevealRunner />
+      <CursorGlow />
       <Header />
 
       <main id="main-content">

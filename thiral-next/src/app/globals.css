@@ -99,6 +99,36 @@ body::before {
   opacity: 0.1;
 }
 
+/* ---------- Premium cursor-follow ambient glow ---------- */
+.cursor-glow {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 110;
+  width: clamp(420px, 34vw, 620px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: 0;
+  transform: translate3d(-100%, -100%, 0) translate(-50%, -50%);
+  background: radial-gradient(
+    circle,
+    rgba(240, 121, 45, 0.13) 0%,
+    rgba(240, 121, 45, 0.065) 32%,
+    rgba(240, 121, 45, 0.018) 56%,
+    transparent 72%
+  );
+  filter: blur(10px);
+  will-change: transform, opacity;
+  contain: strict;
+}
+
+@media (hover: none), (pointer: coarse) {
+  .cursor-glow {
+    display: none;
+  }
+}
+
 @keyframes ambient-shift {
   from {
     background-position: 0% 0%, 100% 100%, center;
@@ -1870,6 +1900,9 @@ button:disabled,
   }
 }
 @media (prefers-reduced-motion: reduce) {
+  .cursor-glow {
+    display: none;
+  }
   * {
     animation: none !important;
     transition: none !important;
