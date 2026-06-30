@@ -66,9 +66,9 @@ These require information that isn't in the source material:
 - **Series images** — placeholder WebP images ship under
   `public/images/series-0X-*.webp` so the layout renders end-to-end. Replace each
   with the real product photo (same filename, 4:5 ratio recommended).
-- **Newsletter** — the form isn't wired to a backend. Connect it to a server-side
-  route handler accepting `{ email, segment }` (see `TODO` in
-  `src/components/Newsletter.tsx`).
+- **Newsletter** — the form now validates input and clearly reports that online
+  registration is unavailable. Production subscriptions still require an
+  external provider/API endpoint and deployment credentials.
 - **Stats verification** — the `33 χρόνια` / `25+ χώρες` figures (marked `*`) come
   from the brief; verify against official company data before publishing (see
   `TODO` in `src/content/landing-copy.ts`).

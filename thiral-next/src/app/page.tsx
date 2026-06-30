@@ -21,7 +21,7 @@ export default function Home() {
       <RevealRunner />
       <Header />
 
-      <main>
+      <main id="main-content">
         <Hero />
         <TrustBar />
         <Certifications />

@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { CONFIGURATOR_URL, faq } from "@/content/landing-copy";
+import { CONFIGURATOR_URL, CONTACT_URL, faq } from "@/content/landing-copy";
 
 const faqJsonLd = {
   "@context": "https://schema.org",
@@ -89,10 +89,11 @@ export default function Faq() {
               href={CONFIGURATOR_URL}
               target="_blank"
               rel="noopener noreferrer"
+              aria-label={`${faq.cta.primary} (ανοίγει σε νέα καρτέλα)`}
             >
               {faq.cta.primary} <span aria-hidden="true">→</span>
             </a>
-            <a className="btn btn-ghost" href="#contact">
+            <a className="btn btn-ghost" href={CONTACT_URL}>
               {faq.cta.secondary}
             </a>
           </div>

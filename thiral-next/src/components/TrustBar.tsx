@@ -2,7 +2,7 @@ import { trustItems, certs } from "@/content/landing-copy";
 
 export function TrustBar() {
   return (
-    <div className="trust">
+    <section className="trust" aria-label="THIRAL σε αριθμούς">
       <div className="wrap">
         <div className="trust-grid">
           {trustItems.map((item) => (
@@ -13,13 +13,13 @@ export function TrustBar() {
           ))}
         </div>
       </div>
-    </div>
+    </section>
   );
 }
 
 export function Certifications() {
   return (
-    <div className="certs">
+    <section className="certs" aria-label={certs.label}>
       <div className="wrap cert-row">
         <span className="cert-label">{certs.label}</span>
         <div className="cert-marks">
@@ -30,6 +30,6 @@ export function Certifications() {
           ))}
         </div>
       </div>
-    </div>
+    </section>
   );
 }

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { series, CONFIGURATOR_URL } from "@/content/landing-copy";
 
 export default function Series() {
@@ -16,12 +17,14 @@ export default function Series() {
               className={`srow reveal${item.reverse ? " reverse" : ""}`}
               key={item.num}
             >
-              <div
-                className="sphoto"
-                role="img"
-                aria-label={item.alt}
-                style={{ backgroundImage: `url(${item.image})` }}
-              />
+              <div className="sphoto">
+                <Image
+                  src={item.image}
+                  alt={item.alt}
+                  fill
+                  sizes="(max-width: 680px) calc(100vw - 36px), (max-width: 960px) calc(100vw - 56px), 520px"
+                />
+              </div>
               <div className="sinfo">
                 <div className="snum">{item.num}</div>
                 <h3 className="stitle">
@@ -48,6 +51,7 @@ export default function Series() {
             href={CONFIGURATOR_URL}
             target="_blank"
             rel="noopener noreferrer"
+            aria-label={`${series.ctaPrimary} (ανοίγει σε νέα καρτέλα)`}
           >
             {series.ctaPrimary} <span aria-hidden="true">→</span>
           </a>

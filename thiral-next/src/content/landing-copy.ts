@@ -2,25 +2,52 @@
 // Centralized here so section components stay presentational.
 
 export const CONFIGURATOR_URL = "https://thiral.door-konfigurator.com/gr";
+export const CONTACT_URL = "https://thiral.gr/epikoinonia/";
+export const PARTNER_URL = "https://thiral.gr/evresi-synergati/";
+export const BECOME_PARTNER_URL = "https://thiral.gr/ginete-synergatis/";
+export const DOWNLOADS_URL = "https://thiral.gr/downloads/";
+export const NEWS_URL = "https://thiral.gr/nea/";
+export const PROFILE_URL = "https://thiral.gr/etairiko-profil/";
+export const PAINTING_URL = "https://thiral.gr/vafeio/";
+export const DOORS_URL = "https://thiral.gr/proionta/portes-alouminiou/";
+export const PANELS_URL = "https://thiral.gr/proionta/panel-alouminiou/";
+export const SCREENS_URL = "https://thiral.gr/proionta/sites/";
 
 export const nav = {
   productsLabel: "Προϊόντα",
   mega: [
     {
       heading: "Πόρτες Αλουμινίου",
-      items: ["Exclusive", "Exclusive Design", "Classic Design", "Elite Pivot", "Xenios Hotel"],
+      items: ["Exclusive", "Exclusive Design", "Classic Design", "Elite Pivot", "Xenios Hotel"].map(
+        (label) => ({ label, href: DOORS_URL }),
+      ),
     },
     {
       heading: "Πάνελ Αλουμινίου",
-      items: ["Exclusive", "Πρεσσαριστά", "Inox", "Θωράκισης", "Renolit"],
+      items: ["Exclusive", "Πρεσσαριστά", "Inox", "Θωράκισης", "Renolit"].map(
+        (label) => ({ label, href: PANELS_URL }),
+      ),
     },
     {
       heading: "Σήτες",
-      items: ["Κάθετες / Οριζόντιες", "Συρόμενες", "Πλισέ", "Smart 22"],
+      items: ["Κάθετες / Οριζόντιες", "Συρόμενες", "Πλισέ", "Smart 22"].map(
+        (label) => ({ label, href: SCREENS_URL }),
+      ),
     },
   ],
-  links: ["Εταιρεία", "Architects Hub", "Door Bespoke", "Δίκτυο", "Επικοινωνία"],
-  languages: ["GR", "EN", "DE", "IT"],
+  links: [
+    { label: "Εταιρεία", href: PROFILE_URL },
+    { label: "Architects Hub", href: DOWNLOADS_URL },
+    { label: "Door Bespoke", href: NEWS_URL },
+    { label: "Δίκτυο", href: PARTNER_URL },
+    { label: "Επικοινωνία", href: CONTACT_URL },
+  ],
+  languages: [
+    { label: "GR", href: "https://thiral.gr/", current: true },
+    { label: "EN", href: "https://thiral.gr/en/", current: false },
+    { label: "DE", href: "https://www.thiral.de/", current: false },
+    { label: "IT", href: "https://thiral-it.door-konfigurator.com/", current: false },
+  ],
 } as const;
 
 export const hero = {
@@ -59,6 +86,7 @@ export const gateway = {
       title: "Πόρτες Αλουμινίου",
       desc: "Κεντρικές πόρτες εισόδου με αρχιτεκτονικό χαρακτήρα, ασφάλεια και θερμομόνωση.",
       go: "Δες τη σειρά",
+      href: DOORS_URL,
     },
     {
       image: "/images/cat-panels.webp",
@@ -66,6 +94,7 @@ export const gateway = {
       title: "Πάνελ Αλουμινίου",
       desc: "Exclusive, πρεσσαριστά, inox, θωράκισης και Renolit — για κάθε αρχιτεκτονική.",
       go: "Δες τη σειρά",
+      href: PANELS_URL,
     },
     {
       image: "/images/cat-screens.webp",
@@ -73,6 +102,7 @@ export const gateway = {
       title: "Σήτες",
       desc: "Κλασικά και σύγχρονα συστήματα προστασίας με διακριτικό σχεδιασμό.",
       go: "Δες τη σειρά",
+      href: SCREENS_URL,
     },
   ],
 } as const;
@@ -207,7 +237,7 @@ export const persona = {
       who: "Χρειάζεσαι τεκμηρίωση, όχι υποσχέσεις.",
       pain: "Τεχνικά φύλλα, αρχεία CAD/BIM, πιστοποιήσεις και αξιόπιστοι χρόνοι παράδοσης — όλα σε ένα σημείο.",
       cta: "Μπες στο Architects Hub",
-      href: "#",
+      href: DOWNLOADS_URL,
     },
     {
       id: "developer",
@@ -216,7 +246,7 @@ export const persona = {
       who: "Προβλέψιμο κόστος. Προβλέψιμος χρόνος.",
       pain: "Σταθερό κόστος, σίγουρη παράδοση και μειωμένο ρίσκο έργου, από την προσφορά μέχρι την εγκατάσταση.",
       cta: "Στείλε στοιχεία έργου",
-      href: "#",
+      href: CONTACT_URL,
     },
     {
       id: "hotel",
@@ -225,7 +255,7 @@ export const persona = {
       who: "Πόρτες που αντέχουν τη φιλοξενία.",
       pain: "Ανθεκτικές, ηχομονωμένες πόρτες έτοιμες για ξενοδοχειακή χρήση και smart access.",
       cta: "Δες τη σειρά Xenios",
-      href: "#",
+      href: DOORS_URL,
     },
     {
       id: "dealer",
@@ -234,7 +264,7 @@ export const persona = {
       who: "Πούλα με στήριξη, όχι μόνος.",
       pain: "Υποστήριξη leads, εργαλεία πώλησης και αξιόπιστη τροφοδοσία για να μεγαλώσεις.",
       cta: "Γίνε συνεργάτης",
-      href: "#",
+      href: BECOME_PARTNER_URL,
     },
     {
       id: "home",
@@ -254,18 +284,21 @@ export const teasers = [
     title: "Όλα τα τεχνικά στοιχεία σε ένα σημείο.",
     desc: "BIM, CAD, τεχνικά φύλλα και πιστοποιήσεις. Κατέβασε Tech Pack & λάβε spec + προσφορά σε 48 ώρες.",
     go: "Είσοδος στο Hub",
+    href: DOWNLOADS_URL,
   },
   {
     k: "Door Bespoke",
     title: "Δεν είναι ένα ακόμα blog για πόρτες.",
     desc: "Ένας χώρος γνώσης, αισθητικής και αποφάσεων — design guides, engineering proof και project stories.",
     go: "Διάβασε",
+    href: NEWS_URL,
   },
   {
     k: "Δίκτυο Συνεργατών",
     title: "Από την ιδέα στην εγκατάσταση.",
     desc: "Πιστοποιημένοι συνεργάτες που υποστηρίζουν επαγγελματίες και ιδιώτες σε κάθε βήμα.",
     go: "Βρες συνεργάτη",
+    href: PARTNER_URL,
   },
 ] as const;
 
@@ -362,28 +395,28 @@ export const footer = {
     {
       heading: "Προϊόντα",
       items: [
-        { label: "Πόρτες Αλουμινίου", href: "#" },
-        { label: "Πάνελ", href: "#" },
-        { label: "Σήτες", href: "#" },
+        { label: "Πόρτες Αλουμινίου", href: DOORS_URL },
+        { label: "Πάνελ", href: PANELS_URL },
+        { label: "Σήτες", href: SCREENS_URL },
         { label: "Configurator", href: CONFIGURATOR_URL },
       ],
     },
     {
       heading: "Για επαγγελματίες",
       items: [
-        { label: "Architects Hub", href: "#" },
-        { label: "Γίνε συνεργάτης", href: "#" },
-        { label: "Partner Kit", href: "#" },
-        { label: "Catalogues", href: "#" },
+        { label: "Architects Hub", href: DOWNLOADS_URL },
+        { label: "Γίνε συνεργάτης", href: BECOME_PARTNER_URL },
+        { label: "Partner Kit", href: DOWNLOADS_URL },
+        { label: "Catalogues", href: DOWNLOADS_URL },
       ],
     },
     {
       heading: "Εταιρεία",
       items: [
-        { label: "Προφίλ", href: "#" },
-        { label: "Βαφείο", href: "#" },
-        { label: "News", href: "#" },
-        { label: "Επικοινωνία", href: "#" },
+        { label: "Προφίλ", href: PROFILE_URL },
+        { label: "Βαφείο", href: PAINTING_URL },
+        { label: "News", href: NEWS_URL },
+        { label: "Επικοινωνία", href: CONTACT_URL },
       ],
     },
   ],

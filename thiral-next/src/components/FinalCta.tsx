@@ -1,4 +1,4 @@
-import { finalCta, CONFIGURATOR_URL } from "@/content/landing-copy";
+import { finalCta, CONFIGURATOR_URL, CONTACT_URL } from "@/content/landing-copy";
 
 export default function FinalCta() {
   return (
@@ -14,10 +14,11 @@ export default function FinalCta() {
             href={CONFIGURATOR_URL}
             target="_blank"
             rel="noopener noreferrer"
+            aria-label={`${finalCta.ctaPrimary} (ανοίγει σε νέα καρτέλα)`}
           >
             {finalCta.ctaPrimary} <span aria-hidden="true">→</span>
           </a>
-          <a className="btn btn-ghost" href="#">
+          <a className="btn btn-ghost" href={CONTACT_URL}>
             {finalCta.ctaGhost}
           </a>
         </div>

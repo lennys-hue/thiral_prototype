@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { footer } from "@/content/landing-copy";
+import { CONFIGURATOR_URL, footer } from "@/content/landing-copy";
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -14,6 +14,7 @@ export default function Footer() {
               alt="THIRAL"
               width={104}
               height={26}
+              sizes="104px"
               style={{ height: 26, width: "auto" }}
             />
             <p className="lead" style={{ fontSize: 14 }}>
@@ -22,17 +23,18 @@ export default function Footer() {
           </div>
           {footer.columns.map((col) => (
             <div key={col.heading}>
-              <h5>{col.heading}</h5>
+              <h2>{col.heading}</h2>
               <ul>
                 {col.items.map((item) => {
-                  const external = item.href.startsWith("http");
+                  const newTab = item.href === CONFIGURATOR_URL;
                   return (
                     <li key={item.label}>
                       <a
                         href={item.href}
-                        {...(external
+                        {...(newTab
                           ? { target: "_blank", rel: "noopener noreferrer" }
                           : {})}
+                        aria-label={newTab ? `${item.label} (ανοίγει σε νέα καρτέλα)` : undefined}
                       >
                         {item.label}
                       </a>

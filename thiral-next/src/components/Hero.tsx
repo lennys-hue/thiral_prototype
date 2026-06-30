@@ -1,9 +1,19 @@
-import { hero, CONFIGURATOR_URL } from "@/content/landing-copy";
+import Image from "next/image";
+import { hero, CONFIGURATOR_URL, PARTNER_URL } from "@/content/landing-copy";
 
 export default function Hero() {
   return (
     <section className="hero" id="top">
-      <div className="hero-bg" aria-hidden="true" />
+      <Image
+        className="hero-bg"
+        src="/images/hero-door.webp"
+        alt=""
+        fill
+        priority
+        fetchPriority="high"
+        sizes="100vw"
+        aria-hidden="true"
+      />
       <div className="hero-photo" aria-hidden="true" />
       <div className="wrap hero-inner">
         <p className="eyebrow" style={{ marginBottom: 24 }}>
@@ -22,10 +32,11 @@ export default function Hero() {
             href={CONFIGURATOR_URL}
             target="_blank"
             rel="noopener noreferrer"
+            aria-label={`${hero.ctaPrimary} (ανοίγει σε νέα καρτέλα)`}
           >
             {hero.ctaPrimary} <span aria-hidden="true">→</span>
           </a>
-          <a className="btn btn-ghost" href="#">
+          <a className="btn btn-ghost" href={PARTNER_URL}>
             {hero.ctaGhost}
           </a>
         </div>

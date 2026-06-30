@@ -2,11 +2,11 @@ import { pillars } from "@/content/landing-copy";
 
 export default function Pillars() {
   return (
-    <section className="section-block">
+    <section className="section-block" id="why-thiral" aria-labelledby="why-heading">
       <div className="wrap">
         <div className="section-head reveal">
           <p className="eyebrow muted">{pillars.eyebrow}</p>
-          <h2 className="display">{pillars.title}</h2>
+          <h2 className="display" id="why-heading">{pillars.title}</h2>
         </div>
         <div className="pillars reveal">
           {pillars.items.map((item) => (
